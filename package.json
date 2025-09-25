@@ -1,0 +1,18 @@
+{
+  "type": "module",
+  "name": "typescript-narrowing-libraries-generics",
+  "version": "1.0.0",
+  "description": "",
+  "main": "narrowing-libraries.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "types": "./narrowing-libraries.d.ts",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "bcryptjs": "^3.0.2",
+    "emoji-random": "^0.1.2"
+  }
+}
